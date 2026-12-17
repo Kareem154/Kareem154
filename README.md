@@ -16,7 +16,7 @@
 
 <br/>
 
-<img src="https://img.shields.io/badge/PHP%20·%20Laravel-Backend%20Developer-2563eb?style=for-the-badge&labelColor=0f172a" />
+<img src="https://img.shields.io/badge/PHP%20%C2%B7%20Laravel-Backend%20Developer-2563eb?style=for-the-badge&labelColor=0f172a" />
 <img src="https://img.shields.io/badge/8%2B-Production%20Projects-0ea5e9?style=for-the-badge&labelColor=0f172a" />
 <a href="https://packagist.org/packages/karim-dev/smart-backup"><img src="https://img.shields.io/badge/Packagist-smart--backup-f59e0b?style=for-the-badge&labelColor=0f172a" /></a>
 <img src="https://img.shields.io/badge/Cairo-Egypt-ef4444?style=for-the-badge&labelColor=0f172a&logo=googlemaps&logoColor=white" />
