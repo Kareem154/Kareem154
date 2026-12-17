@@ -297,6 +297,7 @@ final class Developer
 | **Quality of Life Program** | Backend functionality for financial-aid & beneficiary management | [Live](https://life.ber.org.sa) |
 | **Azhala &amp; Dukhooni** | REST APIs and admin dashboard for two Android mobile applications | Mobile APIs |
 | **Smart Backup** | Open-source Laravel database &amp; storage backup package | [GitHub](https://github.com/Kareem154/SmartBckup) · [Packagist](https://packagist.org/packages/karim-dev/smart-backup) |
+| **Pushify** | Multi-provider Laravel push notifications package (Firebase &amp; OneSignal) | [GitHub](https://github.com/backend-2022/pushify) |
 | **Realtime Chat** | Real-time chat application built with Laravel 12, Reverb &amp; Breeze | [GitHub](https://github.com/Kareem154/chat) |
 | **Versalo Landing** | Responsive mobile-first SaaS landing page with SEO &amp; analytics | [GitHub](https://github.com/Kareem154/versalo-landing) |
 
