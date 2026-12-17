@@ -1,87 +1,69 @@
 <!-- =====================================================================
-     KARIM MOHAMED SOLIMAN · GitHub Profile README
-     Repo:  github.com/Kareem154/Kareem154
-     File:  README.md
+     KARIM MOHAMED SOLIMAN · Backend Architect Profile
+     Repo: github.com/Kareem154/Kareem154
 ===================================================================== -->
 
 <a href="https://github.com/Kareem154">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,35:1e3a8a,100:2563eb&height=260&section=header&text=Karim%20Mohamed%20Soliman&fontSize=40&fontColor=ffffff&fontAlign=50&fontAlignY=38&desc=Backend%20Developer%20%C2%B7%20PHP%20%C2%B7%20Laravel&descSize=18&descAlign=50&descAlignY=62&animation=twinkling" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=slice&color=0:020617,45:064e3b,100:059669&height=215&section=header&text=Karim%20Mohamed%20Soliman&fontSize=42&fontColor=ecfdf5&fontAlign=50&fontAlignY=38&desc=Backend%20Developer%20%C2%B7%20PHP%20%2F%20Laravel%20%C2%B7%20FinTech%20%26%20ERP%20Systems&descSize=17&descAlign=50&descAlignY=63" width="100%" />
 </a>
 
 <div align="center">
 
 <a href="https://github.com/Kareem154">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1100&color=38BDF8&center=true&vCenter=true&width=760&height=44&lines=Building+production+Laravel+APIs+%26+ERP%2FPOS+systems;MySQL+%C2%B7+Redis+%C2%B7+Laravel+Queues+%C2%B7+Sanctum+%26+JWT;Payment+Gateways%3A+Paymob+%C2%B7+HyperPay+%C2%B7+OTP%2FSMS;Author+of+karim-dev%2Fsmart-backup+on+Packagist;Open+to+remote%2C+hybrid+%26+on-site+backend+roles" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1150&color=34D399&center=true&vCenter=true&width=790&height=40&lines=%24+php+artisan+karim%3Astatus+--env%3Dproduction;FinTech%2FERP+Ledgers+%C2%B7+Paymob+%C2%B7+HyperPay+%C2%B7+REST+APIs;2GB%2B+Resumable+Chunked+Uploads+%C2%B7+Redis+%C2%B7+Laravel+Queues;Author+of+karim-dev%2Fsmart-backup+on+Packagist;Cairo%2C+Egypt+%C2%B7+Open+to+Remote%2C+Hybrid+%26+On-site+Roles" />
 </a>
 
 <br/>
 
-<img src="https://img.shields.io/badge/PHP%20%C2%B7%20Laravel-Backend%20Developer-2563eb?style=for-the-badge&labelColor=0f172a" />
-<img src="https://img.shields.io/badge/8%2B-Production%20Projects-0ea5e9?style=for-the-badge&labelColor=0f172a" />
-<a href="https://packagist.org/packages/karim-dev/smart-backup"><img src="https://img.shields.io/badge/Packagist-smart--backup-f59e0b?style=for-the-badge&labelColor=0f172a" /></a>
-<img src="https://img.shields.io/badge/Cairo-Egypt-ef4444?style=for-the-badge&labelColor=0f172a&logo=googlemaps&logoColor=white" />
-
-<br/><br/>
-
-<a href="https://www.linkedin.com/in/kareem-mohamed-578189249/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white&labelColor=0f172a" /></a>
-<a href="mailto:karimsoliman.eg@gmail.com"><img src="https://img.shields.io/badge/Gmail-Message%20me-EA4335?style=flat-square&logo=gmail&logoColor=white&labelColor=0f172a" /></a>
-<a href="https://packagist.org/packages/karim-dev/smart-backup"><img src="https://img.shields.io/badge/Packagist-Package-F28D1A?style=flat-square&logo=packagist&logoColor=white&labelColor=0f172a" /></a>
-<a href="https://github.com/Kareem154"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white&labelColor=0f172a" /></a>
-<img src="https://komarev.com/ghpvc/?username=Kareem154&label=Profile%20views&color=2563eb&style=flat-square&labelColor=0f172a" />
+<a href="https://www.linkedin.com/in/kareem-mohamed-578189249/"><img src="https://img.shields.io/badge/LinkedIn-Karim%20Soliman-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0b1120" /></a>
+<a href="mailto:karimsoliman.eg@gmail.com"><img src="https://img.shields.io/badge/Email-karimsoliman.eg%40gmail.com-10b981?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0b1120" /></a>
+<a href="https://packagist.org/packages/karim-dev/smart-backup"><img src="https://img.shields.io/badge/Packagist-karim--dev%2Fsmart--backup-f59e0b?style=for-the-badge&logo=packagist&logoColor=white&labelColor=0b1120" /></a>
+<img src="https://komarev.com/ghpvc/?username=Kareem154&label=Views&color=059669&style=for-the-badge&labelColor=0b1120" />
 
 </div>
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:2563eb&height=46&section=header&text=About%20Me&fontSize=22&fontColor=ffffff&fontAlign=50&fontAlignY=50" width="100%" />
+### `01 //` System Profile
 
 <table>
 <tr>
-<td width="56%" valign="top">
+<td width="54%" valign="top">
 
-<br/>
+I'm **Karim Mohamed Soliman** — a **PHP / Laravel Backend Developer** in Cairo who thinks in **transactions, data integrity, and throughput**.
 
-I'm **Karim Mohamed Soliman**, a **PHP / Laravel Backend Developer** based in **Cairo**, building production applications across **e-commerce, FinTech/ERP, education, real estate, and logistics**.
+My academic background in **Accounting (English Section)** gives me an unfair advantage on **FinTech & ERP/POS** systems: I don't just wire up CRUD endpoints — I design **double-entry ledgers, idempotent posting guards, and race-safe financial workflows**.
 
-I design **MySQL-backed REST APIs** consumed by Next.js SPAs and mobile apps, organize business logic with **Repository & Service layers**, and keep systems fast using **Redis caching**, **query optimization**, and **Laravel Queues & Jobs**. My background in **Accounting** also powers my work on cloud **ERP/POS** double-entry workflows and financial safeguards.
+At **[Codlop](https://codlop.sa)**, I ship production Laravel backends across **Egypt, Saudi Arabia, and the Gulf** — serving Next.js SPAs and mobile apps with **Repository/Service architecture**, **Redis caching**, **Laravel Queues**, and **Paymob / HyperPay** payment flows.
 
-- 🏗 &nbsp; **Building at Codlop** — production Laravel backends serving Egypt, KSA, and the Gulf
-- 💳 &nbsp; **Integrations** — Paymob, HyperPay, Firebase, OneSignal, OTP/SMS providers, and 2 GB+ resumable chunked uploads
-- 📦 &nbsp; **Open Source** — author of [`karim-dev/smart-backup`](https://packagist.org/packages/karim-dev/smart-backup) Laravel package on Packagist
-- 🎯 &nbsp; **Open to** — Backend Developer (PHP / Laravel) roles — remote, hybrid, or on-site
+- ⚡ **Hard Problems Solved:** Built **2+ GB resumable chunked uploads** with temporary-storage fallback on live platforms
+- 🛡️ **Financial Safeguards:** Transaction-based ledger posting & duplicate-document protection in **CashInOut ERP & POS**
+- 📦 **Open Source:** Author of `karim-dev/smart-backup` & contributor to `backend-2022/pushify`
+- 🌍 **Availability:** Open to **remote, hybrid, and on-site** Backend roles
 
 </td>
-<td width="44%" valign="top">
+<td width="46%" valign="top">
 
-<br/>
-
-```php
-<?php
-
-namespace Karim;
-
-final class Developer
+```jsonc
+// GET /api/v1/engineers/karim-soliman
 {
-    public string $role       = 'Backend Developer';
-    public string $stack      = 'PHP · Laravel · MySQL';
-    public string $city       = 'Cairo, EG';
-    public bool   $openToWork = true;
-
-    /** @return array<string> */
-    public function focus(): array
-    {
-        return [
-            'REST APIs · Sanctum · JWT',
-            'FinTech / ERP & POS',
-            'Redis · Queues · Jobs',
-            'Paymob · HyperPay',
-        ];
-    }
-
-    public function motto(): string
-    {
-        return 'Clean architecture, reliable systems.';
-    }
+  "status": "open_to_opportunities",
+  "role": "Backend Developer (PHP / Laravel)",
+  "location": "Cairo, Egypt (UTC+2)",
+  "current": "Codlop — Production Systems",
+  "domains": [
+    "FinTech & Cloud ERP/POS",
+    "E-Commerce & Marketplaces",
+    "EdTech · Real Estate · Logistics"
+  ],
+  "core_stack": {
+    "backend": ["PHP 8.2+", "Laravel", "Eloquent"],
+    "data": ["MySQL", "Redis", "Indexing"],
+    "async": ["Queues", "Jobs", "Reverb WS"],
+    "payments": ["Paymob", "HyperPay"],
+    "quality": ["Repository/Service", "PHPUnit"]
+  },
+  "education": "B.Sc. Accounting (English), 2020"
 }
 ```
 
@@ -89,249 +71,133 @@ final class Developer
 </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:2563eb&height=46&section=header&text=Tech%20Stack&fontSize=22&fontColor=ffffff&fontAlign=50&fontAlignY=50" width="100%" />
+<br/>
+
+### `02 //` Engineering Pillars
 
 <table>
 <tr>
-<td width="22%" align="right" valign="middle"><b>Backend</b></td>
-<td valign="middle">
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=php,laravel&theme=dark" /></a>
-  <img src="https://img.shields.io/badge/Eloquent_ORM-FF2D20?style=flat-square&logo=laravel&logoColor=white&labelColor=0f172a" />
-  <img src="https://img.shields.io/badge/REST_APIs-2563eb?style=flat-square&labelColor=0f172a" />
-  <img src="https://img.shields.io/badge/Repository_%26_Service-2563eb?style=flat-square&labelColor=0f172a" />
-  <img src="https://img.shields.io/badge/Sanctum-FF2D20?style=flat-square&logo=laravel&logoColor=white&labelColor=0f172a" />
-  <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white&labelColor=0f172a" />
-  <img src="https://img.shields.io/badge/RBAC-2563eb?style=flat-square&labelColor=0f172a" />
+<td width="33.3%" valign="top">
+
+#### 💳 FinTech &amp; ERP Core
+- Chart of Accounts &amp; double-entry debit/credit logic
+- Automated journal entries &amp; financial reporting
+- Transaction-safe posting &amp; duplicate-document guards
+- **Paymob** &amp; **HyperPay** payment gateway workflows
+
 </td>
-</tr>
-<tr>
-<td align="right" valign="middle"><b>Data &amp; Cache</b></td>
-<td valign="middle">
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=mysql,redis&theme=dark" /></a>
-  <img src="https://img.shields.io/badge/Database_Design-2563eb?style=flat-square&labelColor=0f172a" />
-  <img src="https://img.shields.io/badge/Indexing-2563eb?style=flat-square&labelColor=0f172a" />
-  <img src="https://img.shields.io/badge/Query_Optimization-2563eb?style=flat-square&labelColor=0f172a" />
+<td width="33.3%" valign="top">
+
+#### ⚡ Scale &amp; Async Pipelines
+- **2+ GB resumable chunked uploads** with temp fallback
+- **Redis** caching &amp; MySQL index/query optimization
+- Offloading heavy sync work to **Laravel Queues &amp; Jobs**
+- Real-time delivery via **Laravel Reverb**, Firebase &amp; OneSignal
+
 </td>
-</tr>
-<tr>
-<td align="right" valign="middle"><b>Async &amp; Realtime</b></td>
-<td valign="middle">
-  <img src="https://img.shields.io/badge/Laravel_Queues-FF2D20?style=flat-square&logo=laravel&logoColor=white&labelColor=0f172a" />
-  <img src="https://img.shields.io/badge/Jobs_%26_Scheduler-FF2D20?style=flat-square&logo=laravel&logoColor=white&labelColor=0f172a" />
-  <img src="https://img.shields.io/badge/Laravel_Reverb-2563eb?style=flat-square&labelColor=0f172a" />
-  <img src="https://img.shields.io/badge/Chunked_Uploads_2GB%2B-0ea5e9?style=flat-square&labelColor=0f172a" />
-</td>
-</tr>
-<tr>
-<td align="right" valign="middle"><b>Quality &amp; Architecture</b></td>
-<td valign="middle">
-  <img src="https://img.shields.io/badge/PHPUnit-3C9CD7?style=flat-square&labelColor=0f172a" />
-  <img src="https://img.shields.io/badge/SOLID_Principles-2563eb?style=flat-square&labelColor=0f172a" />
-  <img src="https://img.shields.io/badge/MVC-2563eb?style=flat-square&labelColor=0f172a" />
-  <img src="https://img.shields.io/badge/Code_Review-2563eb?style=flat-square&labelColor=0f172a" />
-</td>
-</tr>
-<tr>
-<td align="right" valign="middle"><b>Integrations</b></td>
-<td valign="middle">
-  <img src="https://img.shields.io/badge/Paymob-0080F9?style=flat-square&labelColor=0f172a" />
-  <img src="https://img.shields.io/badge/HyperPay-16A34A?style=flat-square&labelColor=0f172a" />
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black&labelColor=0f172a" />
-  <img src="https://img.shields.io/badge/OneSignal-E54B4D?style=flat-square&logo=onesignal&logoColor=white&labelColor=0f172a" />
-  <img src="https://img.shields.io/badge/OTP_%2F_SMS-2563eb?style=flat-square&labelColor=0f172a" />
-  <img src="https://img.shields.io/badge/Third--Party_APIs-2563eb?style=flat-square&labelColor=0f172a" />
-</td>
-</tr>
-<tr>
-<td align="right" valign="middle"><b>Frontend</b></td>
-<td valign="middle">
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=js,html,css,bootstrap,jquery&theme=dark" /></a>
-  <img src="https://img.shields.io/badge/Blade-FF2D20?style=flat-square&logo=laravel&logoColor=white&labelColor=0f172a" />
-  <img src="https://img.shields.io/badge/AJAX-2563eb?style=flat-square&labelColor=0f172a" />
-</td>
-</tr>
-<tr>
-<td align="right" valign="middle"><b>Tools &amp; OS</b></td>
-<td valign="middle">
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=git,github,linux,ubuntu,docker,postman,vscode&theme=dark" /></a>
-  <img src="https://img.shields.io/badge/Composer-885630?style=flat-square&logo=composer&logoColor=white&labelColor=0f172a" />
-  <img src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white&labelColor=0f172a" />
+<td width="33.3%" valign="top">
+
+#### 🧱 Clean Architecture
+- **Repository &amp; Service** layers with SOLID principles
+- **Sanctum / JWT** auth, **RBAC**, and OTP/SMS flows
+- **PHPUnit** test coverage &amp; production debugging
+- Reusable Composer packages built for other devs
+
 </td>
 </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:2563eb&height=46&section=header&text=Experience&fontSize=22&fontColor=ffffff&fontAlign=50&fontAlignY=50" width="100%" />
+<br/>
 
-<table>
-<tr>
-<td width="24%" align="center" valign="top">
-  <img src="https://img.shields.io/badge/Jan%202025-Present-16A34A?style=for-the-badge&labelColor=0f172a" /><br/>
-  <sub><b>Now</b></sub>
-</td>
-<td valign="top">
-  <h3>Backend Developer (PHP / Laravel) · <a href="https://codlop.sa">Codlop</a> <sub>Egypt · Remote</sub></h3>
-  <ul>
-    <li>Develop and maintain production Laravel applications across e-commerce, FinTech/ERP, education, real estate, logistics, and social-welfare domains for Egypt, Saudi Arabia, and the Gulf</li>
-    <li>Improve backend performance via <b>Redis caching</b>, query optimization, and moving heavy synchronous tasks to <b>Laravel Queues &amp; Jobs</b></li>
-    <li>Apply <b>Repository &amp; Service layers</b> alongside <b>JWT / Sanctum</b> auth and <b>RBAC</b> for Next.js SPAs and mobile clients</li>
-    <li>Built resumable <b>chunked uploads (&gt;2 GB)</b> with temporary-storage fallback on live platforms; integrated <b>Paymob</b>, <b>HyperPay</b>, Firebase, OneSignal, and OTP/SMS providers with PHPUnit coverage</li>
-  </ul>
-</td>
-</tr>
-<tr>
-<td align="center" valign="top">
-  <img src="https://img.shields.io/badge/Feb%202026-Sep%202026-2563eb?style=for-the-badge&labelColor=0f172a" />
-</td>
-<td valign="top">
-  <h3>Backend / Full-Stack Developer · CashInOut ERP &amp; POS <sub>Freelance · Part-time</sub></h3>
-  <ul>
-    <li>Built a cloud <b>ERP/POS</b> product in a two-developer team covering database design, Laravel APIs, UI, and deployment</li>
-    <li>Implemented core accounting workflows: <b>Chart of Accounts</b>, double-entry debit/credit logic, and automated journal entries</li>
-    <li>Developed Sales, Purchases, Suppliers, Customers, inventory, invoicing, POS, financial reporting, and admin permissions</li>
-    <li>Enforced financial safeguards including transaction-based posting and duplicate-document protection</li>
-  </ul>
-</td>
-</tr>
-<tr>
-<td align="center" valign="top">
-  <img src="https://img.shields.io/badge/2023-2024-475569?style=for-the-badge&labelColor=0f172a" />
-</td>
-<td valign="top">
-  <h3>Independent Backend Development Practice <sub>Self-Directed</sub></h3>
-  <ul>
-    <li>Built practical fluency in PHP, Laravel, REST APIs, MySQL, authentication, debugging, Git, and Ubuntu Linux workflows</li>
-  </ul>
-</td>
-</tr>
-</table>
+### `03 //` Production Registry &amp; Experience
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:2563eb&height=46&section=header&text=Featured%20Projects&fontSize=22&fontColor=ffffff&fontAlign=50&fontAlignY=50" width="100%" />
+> **Codlop** `Jan 2025 – Present` · Backend Developer (PHP / Laravel) · *Egypt · Remote*  
+> **CashInOut ERP &amp; POS** `Feb 2026 – Sep 2026` · Backend / Full-Stack Developer (2-dev product team) · *Freelance, Part-time*  
+> **Independent Backend Practice** `2023 – 2024` · PHP, Laravel, REST APIs, MySQL, Ubuntu Linux
+
+| Domain | Platform | What I Built | Live Endpoint |
+| :--- | :--- | :--- | :--- |
+| **FinTech / ERP** | **CashInOut ERP &amp; POS** | Cloud ERP/POS: Chart of Accounts, double-entry accounting, Sales, Purchases, Inventory, POS &amp; safeguards | [`cashinout.store`](https://cashinout.store) |
+| **EdTech** | **Malkat** | Backend REST APIs &amp; admin dashboard powering a Next.js SPA for courses &amp; programs | [`malkat.codlop.sa`](https://malkat.codlop.sa) |
+| **Real Estate** | **Sadiq Al Tajer** | Backend architecture &amp; REST APIs for a Saudi real-estate platform | [`sadiq-eltajer.sa`](https://sadiq-eltajer.sa) |
+| **E-Commerce** | **Tasamym** | Backend development &amp; MySQL query optimization for a KSA design marketplace | [`tasamym22.com`](https://tasamym22.com) |
+| **Logistics** | **Zamil** | Backend development &amp; third-party API integrations | [`zamil.codlop.sa`](https://zamil.codlop.sa) |
+| **Education** | **Manahil** | Student registration, course management &amp; employment-module APIs | [`manahil.edu.sa`](https://manahil.edu.sa) |
+| **Social Welfare** | **Quality of Life Program** | Backend workflows for beneficiary &amp; financial-aid management | [`life.ber.org.sa`](https://life.ber.org.sa) |
+| **Mobile APIs** | **Azhala &amp; Dukhooni** | REST APIs &amp; admin dashboard serving two production Android applications | `Android Production` |
+
+<br/>
+
+### `04 //` Open Source &amp; Composer Spotlight
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 💰 &nbsp; CashInOut ERP &amp; POS
-<sub>FinTech / Cloud ERP &amp; POS · <a href="https://cashinout.store">cashinout.store →</a></sub>
+#### 📦 `karim-dev/smart-backup`
+```bash
+composer require karim-dev/smart-backup
+```
+Published Laravel package wrapping `spatie/laravel-backup` with DB backup tracking, Artisan commands, optional dashboard/API routes, bulk delete &amp; auto `mysqldump` detection.
 
-<p>Cloud ERP/POS platform featuring a full Chart of Accounts, double-entry debit/credit journal entries, Sales, Purchases, inventory, invoicing, POS, financial reporting, and transaction-safe posting.</p>
-
-<img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white&labelColor=0f172a" />
-<img src="https://img.shields.io/badge/FinTech_%2F_ERP-16A34A?style=flat-square&labelColor=0f172a" />
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white&labelColor=0f172a" />
+<a href="https://packagist.org/packages/karim-dev/smart-backup"><img src="https://img.shields.io/packagist/v/karim-dev/smart-backup?style=flat-square&color=10b981&labelColor=0b1120" /></a>
+<a href="https://packagist.org/packages/karim-dev/smart-backup"><img src="https://img.shields.io/packagist/dt/karim-dev/smart-backup?style=flat-square&color=f59e0b&labelColor=0b1120" /></a>
+<a href="https://github.com/Kareem154/SmartBckup"><img src="https://img.shields.io/github/stars/Kareem154/SmartBckup?style=flat-square&color=059669&labelColor=0b1120" /></a>
 
 </td>
 <td width="50%" valign="top">
 
-### 📦 &nbsp; Smart Backup (`karim-dev/smart-backup`)
-<sub>Open Source Laravel Package · <a href="https://packagist.org/packages/karim-dev/smart-backup">Packagist →</a> · <a href="https://github.com/Kareem154/SmartBckup">GitHub →</a></sub>
-
-<p>Published Composer package wrapping <code>spatie/laravel-backup</code> with a clean workflow: tracks backup records in the database, ships Artisan commands &amp; optional API/dashboard routes, and auto-detects <code>mysqldump</code>.</p>
-
-<img src="https://img.shields.io/badge/PHP_8.2%2B-777BB4?style=flat-square&logo=php&logoColor=white&labelColor=0f172a" />
-<img src="https://img.shields.io/badge/Packagist-F28D1A?style=flat-square&logo=packagist&logoColor=white&labelColor=0f172a" />
-<img src="https://img.shields.io/badge/PHPUnit-3C9CD7?style=flat-square&labelColor=0f172a" />
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-### 📚 &nbsp; Malkat
-<sub>EdTech Platform · <a href="https://malkat.codlop.sa">malkat.codlop.sa →</a></sub>
-
-<p>Backend REST APIs and admin dashboard powering a Next.js SPA for courses, activities, books, and learning programs with RBAC and structured workflow management.</p>
-
-<img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white&labelColor=0f172a" />
-<img src="https://img.shields.io/badge/REST_API-2563eb?style=flat-square&labelColor=0f172a" />
-<img src="https://img.shields.io/badge/RBAC-2563eb?style=flat-square&labelColor=0f172a" />
-
-</td>
-<td valign="top">
-
-### 🏢 &nbsp; Sadiq Al Tajer
-<sub>Saudi Real Estate · <a href="https://sadiq-eltajer.sa">sadiq-eltajer.sa →</a></sub>
-
-<p>Backend development and REST APIs for a Saudi real-estate platform supporting property listings, client inquiries, and scalable web/mobile consumption.</p>
-
-<img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white&labelColor=0f172a" />
-<img src="https://img.shields.io/badge/REST_API-2563eb?style=flat-square&labelColor=0f172a" />
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white&labelColor=0f172a" />
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-### 🛍️ &nbsp; Tasamym
-<sub>KSA Design Marketplace · <a href="https://tasamym22.com">tasamym22.com →</a></sub>
-
-<p>E-commerce backend development and MySQL database optimization for a Saudi design marketplace, improving query performance and order workflows.</p>
-
-<img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white&labelColor=0f172a" />
-<img src="https://img.shields.io/badge/E--Commerce-2563eb?style=flat-square&labelColor=0f172a" />
-<img src="https://img.shields.io/badge/Query_Optimization-0ea5e9?style=flat-square&labelColor=0f172a" />
-
-</td>
-<td valign="top">
-
-### 🚚 &nbsp; Zamil &amp; Manahil
-<sub>Logistics &amp; Education · <a href="https://zamil.codlop.sa">zamil.codlop.sa →</a> · <a href="https://manahil.edu.sa">manahil.edu.sa →</a></sub>
-
-<p>Backend development and third-party API integrations for <b>Zamil</b> (Logistics), plus student registration, course management, and employment-module APIs for <b>Manahil</b> (Education).</p>
-
-<img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white&labelColor=0f172a" />
-<img src="https://img.shields.io/badge/Third--Party_APIs-2563eb?style=flat-square&labelColor=0f172a" />
-<img src="https://img.shields.io/badge/Queues-FF2D20?style=flat-square&labelColor=0f172a" />
+#### 🔔 `backend-2022/pushify` &amp; Lab Repos
+- **[Pushify](https://github.com/backend-2022/pushify)** — Multi-provider Laravel push notifications package (**Firebase &amp; OneSignal**) with an extensible driver architecture *(Co-author)*
+- **[Realtime Chat](https://github.com/Kareem154/chat)** — **Laravel 12 + Laravel Reverb** WebSockets chat app with Breeze &amp; Pest
+- **[Versalo Landing](https://github.com/Kareem154/versalo-landing)** — Mobile-first SaaS landing page with GTM `dataLayer` tracking &amp; SEO tags
 
 </td>
 </tr>
 </table>
 
-<details>
-<summary><b>📂 &nbsp; More Production Platforms &amp; GitHub Repositories</b></summary>
 <br/>
 
-| Project | What it is | Links |
-|---|---|---|
-| **Quality of Life Program** | Backend functionality for financial-aid & beneficiary management | [Live](https://life.ber.org.sa) |
-| **Azhala &amp; Dukhooni** | REST APIs and admin dashboard for two Android mobile applications | Mobile APIs |
-| **Smart Backup** | Open-source Laravel database &amp; storage backup package | [GitHub](https://github.com/Kareem154/SmartBckup) · [Packagist](https://packagist.org/packages/karim-dev/smart-backup) |
-| **Pushify** | Multi-provider Laravel push notifications package (Firebase &amp; OneSignal) | [GitHub](https://github.com/backend-2022/pushify) |
-| **Realtime Chat** | Real-time chat application built with Laravel 12, Reverb &amp; Breeze | [GitHub](https://github.com/Kareem154/chat) |
-| **Versalo Landing** | Responsive mobile-first SaaS landing page with SEO &amp; analytics | [GitHub](https://github.com/Kareem154/versalo-landing) |
+### `05 //` Tech Matrix
 
-</details>
+<div align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=php,laravel,mysql,redis,js,html,css,bootstrap,jquery,git,github,linux,ubuntu,docker,postman,vscode&perline=8&theme=dark" />
+  </a>
+</div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:2563eb&height=46&section=header&text=Education%20%26%20Achievements&fontSize=22&fontColor=ffffff&fontAlign=50&fontAlignY=50" width="100%" />
+<br/>
+
+| Layer | Technologies &amp; Practices |
+| :--- | :--- |
+| **Backend &amp; APIs** | `PHP` · `Laravel` · `Eloquent ORM` · `REST APIs` · `Laravel Sanctum` · `JWT` · `RBAC` · `Repository & Service Layers` · `SOLID` |
+| **Data &amp; Async** | `MySQL` · `Database Design` · `Indexing` · `Query Optimization` · `Redis Caching` · `Laravel Queues & Jobs` · `Scheduled Tasks` · `Laravel Reverb` |
+| **Payments &amp; Cloud** | `Paymob` · `HyperPay` · `Firebase` · `OneSignal` · `OTP / SMS Providers` · `Third-Party APIs` · `Resumable Chunked Uploads` |
+| **Quality &amp; Workflow** | `PHPUnit` · `Git` · `GitHub` · `Composer` · `Ubuntu Linux` · `Docker` · `Postman` · `Jira` · `Blade` · `AJAX` |
+
+<br/>
+
+### `06 //` Education, Badges &amp; Telemetry
 
 <table>
 <tr>
-<td width="56%" valign="top">
+<td width="52%" valign="top">
 
-### 🎓 &nbsp; Bachelor of Commerce — Accounting (English Section)
-**Menoufia University, Egypt** &nbsp;·&nbsp; 2020
+#### 🎓 Academic Foundation
+**Bachelor of Commerce — Accounting (English Section)**  
+Menoufia University, Egypt · `2020`
 
-<br/>
-
-<img src="https://img.shields.io/badge/Major-Accounting_(English)-2563eb?style=for-the-badge&labelColor=0f172a" />
-<img src="https://img.shields.io/badge/Arabic-Native-16A34A?style=for-the-badge&labelColor=0f172a" />
-<img src="https://img.shields.io/badge/English-Intermediate-0ea5e9?style=for-the-badge&labelColor=0f172a" />
-
-<br/><br/>
-
-<sub>Accounting background directly supports double-entry ERP/POS logic, financial safeguards, and payment gateway workflows.</sub>
+- **Languages:** Arabic *(Native)* · English *(Intermediate)*
+- **Cross-disciplinary Edge:** Accounting principles applied directly to ERP/POS double-entry ledgers, audit trails &amp; payment reconciliation
 
 </td>
-<td width="44%" valign="top" align="center">
+<td width="48%" valign="top" align="center">
 
-### 🏆 &nbsp; GitHub Achievements
+#### 🏆 GitHub Achievements
 <br/>
-
-<img src="https://github.githubassets.com/assets/pull-shark-gold-90985540b385.png" width="76" alt="Pull Shark Gold" title="Pull Shark (Gold) · merged pull requests" />
-&nbsp;&nbsp;&nbsp;
-<img src="https://github.githubassets.com/assets/pair-extraordinaire-default-579438a20e01.png" width="76" alt="Pair Extraordinaire" title="Pair Extraordinaire · coauthored a merged pull request" />
-
+<img src="https://github.githubassets.com/assets/pull-shark-gold-90985540b385.png" width="76" alt="Pull Shark Gold" title="Pull Shark (Gold)" />
+&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://github.githubassets.com/assets/pair-extraordinaire-default-579438a20e01.png" width="76" alt="Pair Extraordinaire" title="Pair Extraordinaire" />
 <br/>
 <sub><b>Pull Shark (Gold)</b> &nbsp;·&nbsp; <b>Pair Extraordinaire</b></sub>
 
@@ -339,39 +205,37 @@ final class Developer
 </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:2563eb&height=46&section=header&text=GitHub%20Stats&fontSize=22&fontColor=ffffff&fontAlign=50&fontAlignY=50" width="100%" />
-
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Kareem154&theme=github_dark" width="98%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Kareem154&theme=vue" width="98%" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Kareem154&theme=github_dark" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Kareem154&theme=github_dark&utcOffset=2" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Kareem154&theme=vue" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Kareem154&theme=vue&utcOffset=2" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Kareem154&theme=github_dark" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Kareem154&theme=github_dark" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Kareem154&theme=vue" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Kareem154&theme=vue" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Kareem154&hide_border=true&background=0d1117&ring=2563eb&fire=f59e0b&currStreakLabel=38bdf8&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e" />
+  <img src="https://streak-stats.demolab.com/?user=Kareem154&hide_border=true&background=0b1120&ring=10b981&fire=f59e0b&currStreakLabel=34d399&sideLabels=cbd5e1&currStreakNum=f8fafc&sideNums=cbd5e1&dates=64748b" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:2563eb&height=46&section=header&text=Let%27s%20Connect&fontSize=22&fontColor=ffffff&fontAlign=50&fontAlignY=50" width="100%" />
+<br/>
 
 <p align="center">
-  Open to <b>Backend Developer (PHP / Laravel)</b> roles — remote, hybrid, or on-site.<br/>
-  Email or LinkedIn is the fastest way to reach me.
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/kareem-mohamed-578189249/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0f172a" /></a>
-  <a href="mailto:karimsoliman.eg@gmail.com"><img src="https://img.shields.io/badge/Gmail-Contact%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0f172a" /></a>
-  <a href="https://github.com/Kareem154"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0f172a" /></a>
+  <b>Let's build something reliable.</b><br/>
+  <sub>Open to Backend Developer (PHP / Laravel) roles &amp; FinTech/ERP architecture consulting · <code>karimsoliman.eg@gmail.com</code></sub>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,50:1e3a8a,100:0f172a&height=110&section=footer" width="100%" />
+  <a href="https://www.linkedin.com/in/kareem-mohamed-578189249/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0b1120" /></a>
+  <a href="mailto:karimsoliman.eg@gmail.com"><img src="https://img.shields.io/badge/Gmail-Message%20Me-10b981?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0b1120" /></a>
+  <a href="https://github.com/Kareem154"><img src="https://img.shields.io/badge/GitHub-Follow-059669?style=for-the-badge&logo=github&logoColor=white&labelColor=0b1120" /></a>
 </p>
+
+<a href="https://github.com/Kareem154">
+  <img src="https://capsule-render.vercel.app/api?type=slice&color=0:059669,55:064e3b,100:020617&height=105&section=footer" width="100%" />
+</a>
